@@ -1,3 +1,7 @@
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=SautrikCh14&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
+
 <div align="center">
 
 <!-- ANIMATED GRADIET DIVIDER -->
