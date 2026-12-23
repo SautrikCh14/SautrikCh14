@@ -3,6 +3,8 @@
 <!-- ANIMATED GRADIET DIVIDER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=header&text=Sautrik%20Chattopadhyay&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%"/>
 
+![Profile Views](https://komarev.com/ghpvc/?username=SautrikCh14&color=8957e5&style=for-the-badge&label=PROFILE+VIEWS)
+
 </div>
 
 <!-- ANIMATED BADGE ROW -->
