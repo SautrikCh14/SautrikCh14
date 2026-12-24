@@ -220,6 +220,19 @@ const developer = {
 
 ---
 
+<!-- GitHub Contribution City -->
+<h2 align="center">🏙️ GitHub Contribution City</h2>
+
+<p align="center">
+  <a href="https://gitcity.natrajx.in/SautrikCh14">
+    <img
+      src="https://gitcity.natrajx.in/api/svg?u=SautrikCh14&theme=aurora"
+      width="100%"
+      alt="GitHub Contribution City"
+    />
+  </a>
+</p>
+
 # 📈 𝗚𝗶𝘁𝗛𝘂𝗯 𝗦𝘁𝗮𝘁𝘀
 
 <p align="center">
